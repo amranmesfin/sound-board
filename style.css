@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #5c1a33;
+  color: #fde4ec;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #f8bbd0;
+  margin: 0 0 10px;
+}
+
+#buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 700px;
+}
+
+.btn {
+  background-color: #f8bbd0;
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 6px 0 #7a1f3d;
+  color: #5c1a33;
+  margin: 1rem;
+  padding: 1.5rem 3rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: inherit;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:focus {
+  outline: none;
+}
+
+/* Added by JavaScript while a sound is playing */
+.btn.playing {
+  background-color: #ec6f9a;
+  color: #fff;
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #7a1f3d;
+}
+
+.hint {
+  opacity: 0.7;
+}
